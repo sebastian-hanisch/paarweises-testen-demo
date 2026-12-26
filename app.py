@@ -98,6 +98,17 @@ mögliche Test ist eine Menge, und gesucht sind möglichst wenige Mengen. Die **
 Weiter unten: fünf Experimente (Abschnitte 🔬 1 bis 5), **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/paarweises-testen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein System hat mehrere Einstellungen mit jeweils einigen Werten. Alle Kombinationen zu testen, wird schnell zu viel. Ein **paarweiser Testplan** verlangt weniger: Für je zwei Einstellungen soll **jedes Wertepaar** in mindestens einem Test vorkommen. Weil ein Test viele Paare auf einmal enthält, können dafür wenige Tests reichen. Die Demo baut solche Pläne und vergleicht sie mit der kleinsten bekannten Testzahl. Ein solcher Plan sagt nicht zu, dass jede Kombination aus drei Einstellungen vorkommt, und er nennt nach einem Fehlschlag nicht unbedingt, welches Paar schuld war. Abgedeckt heißt nicht fehlerfrei.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/paarweises-testen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.info(TX.kernbotschaft(TAB))
 
 with st.expander("So funktioniert das paarweise Testen", expanded=True):
@@ -471,6 +482,25 @@ ohne Abkühlen nicht.
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/paarweises-testen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind die Zahl der Parameter und die Zahl der Werte je Parameter. Gesucht ist ein Testplan mit möglichst wenigen Zeilen, in dem für je zwei Parameter jedes Wertepaar vorkommt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $k$ | Zahl der Parameter |
+| $v$ | Zahl der Werte je Parameter |
+| $N$ | Zahl der Tests |
+| $s$ | ein möglicher Test (eine Belegung aller Parameter) |
+| $x_s$ | 1, wenn der Test $s$ im Plan steht, sonst 0 |
+| $e$ | ein Wertepaar zweier Parameter |
+| $t$ | Zahl der Parameter in einer betrachteten Kombination |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/paarweises-testen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Gegeben** sind $k \ge 2$ Parameter mit je $v \ge 2$ Werten. **Gesucht** ist ein Feld $A$ mit $N$ Zeilen (Tests) und $k$ Spalten, Einträge

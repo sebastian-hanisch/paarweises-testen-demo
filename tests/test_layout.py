@@ -97,6 +97,6 @@ def test_k_bleibt_beim_wechsel_der_werte_erhalten_oder_wird_begrenzt():
 def test_so_funktioniert_steht_nach_der_einleitung_und_vor_dem_testplan():
     at = _app()
     titel = [e.label for e in at.expander]
-    assert titel[0] == "So funktioniert das paarweise Testen"
+    assert titel[:2] == ["💬 In einfachen Worten", "So funktioniert das paarweise Testen"]
     assert "📐 Mathematische Formulierung" == titel[-1]
     assert "⚠️ Annahmen, Grenzen und bekannte Probleme" in titel
