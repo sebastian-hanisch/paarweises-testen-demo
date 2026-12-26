@@ -6,7 +6,7 @@ Belege:
 - „v² (orthogonales Feld)“: v² Tests sind immer nötig (die v² Wertepaare der ersten zwei Parameter brauchen verschiedene Tests) und reichen hier, weil es
   ein orthogonales Feld gibt (die Demo baut es selbst, `pwt_konstruktion`).
 - „selbst bewiesen“: im Test dieser Demo durch vollständige Suche nachgeprüft (v = 2 bis 15 Parameter; 3 Werte mit 5 Parametern).
-- „Formel“: für zwei Werte ist die kleinste Testzahl das kleinste N mit k <= C(N−1, ⌈N/2⌉) (Rényi, Katona, Kleitman und Spencer; Originale nicht gelesen).
+- „Formel“: für zwei Werte ist die kleinste Testzahl das kleinste N mit k <= C(N−1, ⌈N/2⌉) (Katona sowie Kleitman und Spencer, zitiert nach Kokkala u. a.).
 - „Literatur“: Werte und Spannen nach Kokkala, Meagher, Naserasr, Nurmela, Östergård, Stevens (https://arxiv.org/abs/1901.03594, Tabelle 2 und Text).
   Dort beruhen die Aussagen „weniger Tests sind unmöglich“ auf Rechnersuche; diese Demo prüft sie nicht nach.
 """

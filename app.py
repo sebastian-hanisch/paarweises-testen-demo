@@ -380,15 +380,16 @@ with st.expander("📚 Zum Weiterlesen: was die Literatur sagt (hier nicht gemes
   10 Werten 9,5 %. Mit Nebenbedingungen kann Zufall beliebig schlechter sein (dieselbe Arbeit).
 * **Studien zu bekannten Fehlern** (etwa vom NIST): In mehreren Auswertungen bereits bekannter Fehler genügten oft ein oder zwei Bedingungen zum
   Auslösen; die Anteile schwankten stark nach System. Das sind keine Erkennungsraten paarweiser Testpläne.
-* **Konfigurierbare C-Programme:** In einem Vergleich von 10 Auswahlverfahren an 135 bekannten Konfigurationsfehlern in 24 Systemen waren nach dem
-  Effizienzmaß der Arbeit einfache Regeln wie „alles an und alles aus“ am besten; die t-weisen Verfahren fanden mehr Fehler. Die Rangfolge hing an den
-  Annahmen (Medeiros u. a., ICSE 2016; teilweise gelesen). Auch hier ist die Grundmenge die der bekannten Fehler.
+* **Konfigurierbare C-Programme:** In einem Vergleich von 10 Auswahlverfahren an 135 bekannten Konfigurationsfehlern in 24 Systemen lag unter
+  vereinfachenden Annahmen nach dem Effizienzmaß der Arbeit die Regel „alles an und alles aus“ vorn und die paarweise Auswahl auf Platz zwei; die
+  t-weisen Verfahren fanden mehr Fehler. Die Rangfolge hing an den Annahmen (Medeiros u. a., ICSE 2016; teilweise gelesen). Auch hier ist die
+  Grundmenge die der bekannten Fehler.
 * **Welche Kombination war schuld, ohne Nachtests?** Das garantieren erst **Locating** und **Detecting Arrays**, und nur bei vorab begrenzter Zahl und
   Stärke der Fehler und sicherem Scheitern (Definitionen nach Colbourn und McClary, Vorabfassung). Bei 3 Parametern mit 3 Werten wird für höchstens
   einen Fehler ein kleinstes solches Feld mit 15 statt 9 Tests angegeben (Konishi u. a., https://arxiv.org/abs/1904.07480; teilweise gelesen). Hier nicht gebaut.
-* **Reihenfolgen** sind ein anderes Problem: Soll jede Reihenfolge je zweier Ereignisse vorkommen, reichen 2 Tests (eine Reihenfolge und ihre
-  Umkehrung), aber **nur ohne Vorrangregeln und mit jedem Ereignis genau einmal je Test** (Chee, Colbourn, Horsley, Zhou, SIAM Journal on Discrete
-  Mathematics 27, 2013; teilweise gelesen).
+* **Reihenfolgen** sind ein anderes Problem: Soll jede Reihenfolge je zweier Ereignisse vorkommen und enthält **jeder Test jedes Ereignis genau
+  einmal**, reichen **ohne Vorrangregeln** 2 Tests (eine Reihenfolge und ihre Umkehrung); mit Vorrangregeln können mehr nötig sein (Chee, Colbourn,
+  Horsley, Zhou, SIAM Journal on Discrete Mathematics 27, 2013; teilweise gelesen).
         """
     )
 
@@ -516,8 +517,8 @@ denselben Wert (sonst stünde ein Paar zweimal da), also keine $t$-Kombination.
 immer, beim Abkühlen sonst mit Wahrscheinlichkeit $e^{-\Delta f / T}$; $T$ fällt je Lauf geometrisch von 0,15 auf 0,02.
 
 **Literatur** (Stand 2026-11-29): Kokkala, Meagher, Naserasr, Nurmela, Östergård, Stevens, „On the structure of small strength-2 covering arrays“,
-https://arxiv.org/abs/1901.03594 (Kurzfassung, Einleitung, Abschnitt 4 mit Tabelle 2 gelesen). Formel für zwei Werte nach Rényi, Katona sowie
-Kleitman und Spencer, hier nach Zweitquellen (Originale nicht gelesen).
+https://arxiv.org/abs/1901.03594 (Kurzfassung, Einleitung, Abschnitt 4 mit Tabelle 2 gelesen). Formel für zwei Werte nach Katona sowie
+Kleitman und Spencer, zitiert nach derselben Arbeit.
         """
     )
 

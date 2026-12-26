@@ -2,8 +2,9 @@
 
 Für jeden neuen Test werden mehrere Kandidaten gebaut: Jeder beginnt mit einem zufälligen noch offenen Wertepaar; die übrigen Parameter kommen in
 zufälliger Reihenfolge hinzu und bekommen jeweils den Wert, der mit den schon belegten die meisten offenen Paare deckt (Gleichstand zufällig). Der
-Kandidat mit den meisten neuen Paaren wird übernommen. So baut es auch das AETG-System (Cohen, Dalal, Fredman, Patton), hier aber ohne dessen weitere
-Einzelheiten. Das ist **nicht** das exakt gierige Verfahren (das unter allen v^k Tests den besten wählt) und garantiert nichts, was nur für dieses gilt.
+Kandidat mit den meisten neuen Paaren wird übernommen. Vereinfacht in Anlehnung an das AETG-System (Cohen, Dalal, Fredman, Patton), das nach der
+Beschreibung bei Lei u. a. (2007) Test für Test ergänzt und jeden Test gierig auf möglichst viele offene Kombinationen baut; die AETG-Arbeit selbst ist
+nicht gelesen. Das ist **nicht** das exakt gierige Verfahren (das unter allen v^k Tests den besten wählt) und garantiert nichts, was nur für dieses gilt.
 
 Intern hat jedes Wertepaar eine Nummer: Parameterpaar (i < j) mal v² plus a·v + b.
 """

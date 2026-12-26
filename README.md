@@ -63,7 +63,7 @@ Alle Verfahren sind **eigene schlichte Fassungen**, keines ist ein Originalprogr
 | Verfahren | Idee |
 |---|---|
 | nach IPOG | Parameter für Parameter: vorhandene Tests waagrecht verlängern, fehlende Paare senkrecht ergänzen; Gleichstände zufällig (die Fassung der Literatur ist deterministisch) |
-| AETG-artig | Test für Test: mehrere Kandidaten, je Parameter in Zufallsfolge gierig belegt; der Kandidat mit den meisten neuen Paaren wird übernommen. Garantiert nichts, was nur für das exakt gierige Verfahren gilt |
+| AETG-artig | Test für Test: mehrere Kandidaten, jeder mit einem zufälligen offenen Paar begonnen und dann Parameter für Parameter in Zufallsfolge gierig belegt; der Kandidat mit den meisten neuen Paaren wird übernommen. Garantiert nichts, was nur für das exakt gierige Verfahren gilt |
 | gierige Neustarts | das kleinste Feld aus R Läufen eines der beiden Verfahren |
 | Suche bei fester Testzahl | Start beim Plan nach IPOG; „ein Test weniger“: zufälliges Feld, je Schritt ein Eintrag; angenommen wird, was nicht mehr Paare offen lässt (**ohne Abkühlen**, Voreinstellung) oder zusätzlich eine Verschlechterung d mit Wahrscheinlichkeit exp(−d/T) (**mit Abkühlen**, [Simulated Annealing](https://github.com/sebastian-hanisch/simulated-annealing-demo), T von 0,15 auf 0,02 je Lauf). Läufe zu 50 000 Schritten |
 | Konstruktion | Felder mit genau v² Tests: Körperarithmetik (v = 2, 3, 4, 5) bzw. zwei [orthogonale lateinische Quadrate](https://github.com/sebastian-hanisch/orthogonale-quadrate-demo) der Ordnung 10 |
@@ -182,17 +182,18 @@ genau ein Test, und seine k(k−1)/2 Paare stehen sonst nirgends. Beim 9-Test-Fe
   Zufall beliebig schlechter sein (dieselbe Arbeit).
 - **Studien zu bekannten Fehlern** (etwa vom NIST): In mehreren Auswertungen bereits bekannter Fehler genügten oft ein oder zwei Bedingungen; die Anteile
   schwankten stark nach System. Das sind keine Erkennungsraten paarweiser Testpläne; Zahlen dazu werden hier nicht wiedergegeben.
-- **Konfigurierbare C-Programme:** In einem Vergleich von 10 Auswahlverfahren an 135 bekannten Konfigurationsfehlern in 24 Systemen waren nach dem
-  Effizienzmaß der Arbeit einfache Regeln wie „alles an und alles aus“ am besten; die t-weisen Verfahren fanden mehr Fehler. Die Rangfolge hing an den
-  Annahmen (Medeiros u. a., ICSE 2016; teilweise gelesen). Die Grundmenge sind bekannte Fehler.
+- **Konfigurierbare C-Programme:** In einem Vergleich von 10 Auswahlverfahren an 135 bekannten Konfigurationsfehlern in 24 Systemen lag unter
+  vereinfachenden Annahmen nach dem Effizienzmaß der Arbeit die Regel „alles an und alles aus“ vorn und die paarweise Auswahl auf Platz zwei; die
+  t-weisen Verfahren fanden mehr Fehler. Die Rangfolge hing an den Annahmen (Medeiros u. a., ICSE 2016; teilweise gelesen). Die Grundmenge sind
+  bekannte Fehler.
 - **Locating und Detecting Arrays** garantieren das Eingrenzen ohne Nachtests, aber nur bei vorab begrenzter Zahl und Stärke der Fehler und sicherem
   Scheitern (Definitionen nach Colbourn und McClary, Vorabfassung). Bei 3 Parametern mit 3 Werten wird für höchstens einen Fehler ein kleinstes
   solches Feld mit 15 statt 9 Testfällen angegeben (Konishi u. a., https://arxiv.org/abs/1904.07480; teilweise gelesen).
-- **Reihenfolgen:** Soll jede Reihenfolge je zweier Ereignisse vorkommen, reichen 2 Testfälle (eine Reihenfolge und ihre Umkehrung), aber nur ohne
-  Vorrangregeln und mit jedem Ereignis genau einmal je Test (Chee, Colbourn, Horsley, Zhou, SIAM Journal on Discrete Mathematics 27, 2013; teilweise
-  gelesen).
+- **Reihenfolgen:** Soll jede Reihenfolge je zweier Ereignisse vorkommen und enthält jeder Test jedes Ereignis genau einmal, reichen ohne
+  Vorrangregeln 2 Testfälle (eine Reihenfolge und ihre Umkehrung); mit Vorrangregeln können mehr nötig sein (Chee, Colbourn, Horsley, Zhou, SIAM
+  Journal on Discrete Mathematics 27, 2013; teilweise gelesen).
 - **Kleinste Testzahlen:** Kokkala, Meagher, Naserasr, Nurmela, Östergård, Stevens, https://arxiv.org/abs/1901.03594 (Kurzfassung, Einleitung,
-  Abschnitt 4 mit Tabelle 2 gelesen). Formel für zwei Werte nach Rényi, Katona sowie Kleitman und Spencer (nach Zweitquellen; Originale nicht gelesen).
+  Abschnitt 4 mit Tabelle 2 gelesen). Formel für zwei Werte nach Katona sowie Kleitman und Spencer, zitiert nach derselben Arbeit.
 
 ## Ehrliche Grenzen
 
